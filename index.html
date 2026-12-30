@@ -1023,10 +1023,10 @@
     margin-bottom: 4px;
   }
 
-  /* 2.2 Pain Points: Clean Editorial 2-Col Blocks directly on Canvas */
+  /* 2.2 Deep Pain Analysis Cards */
   .pain-grid {
     display: grid;
-    grid-template-columns: 1fr 1fr;
+    grid-template-columns: 1fr;
     gap: 14px;
   }
   .pain-block {
@@ -1040,52 +1040,132 @@
     align-items: center;
     justify-content: space-between;
     gap: 8px;
-    padding-bottom: 10px;
+    padding-bottom: 11px;
     margin-bottom: 12px;
     border-bottom: 1px solid var(--border-subtle);
+    flex-wrap: wrap;
   }
-  .pain-title { font-family: var(--font-serif); font-size: 16px; font-weight: 500; }
-  .pain-list { margin: 0; padding-left: 18px; color: var(--charcoal); line-height: 1.7; }
-  .pain-list li { margin-bottom: 8px; }
-  .pain-list li:last-child { margin-bottom: 0; }
+  .pain-title { font-family: var(--font-serif); font-size: 16.5px; font-weight: 500; color: var(--ink); }
+  .pain-analysis-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+    margin-bottom: 13px;
+  }
+  .pa-box {
+    background: var(--canvas);
+    border: 1px solid var(--border-subtle);
+    border-radius: 10px;
+    padding: 11px 13px;
+    font-size: 13.2px;
+    color: var(--charcoal);
+    line-height: 1.62;
+  }
+  .pa-box.deep {
+    background: var(--brand-tint);
+    border-color: var(--brand-ring);
+  }
+  .pa-label {
+    font-size: 11.5px;
+    font-weight: 600;
+    color: var(--stone);
+    margin-bottom: 4px;
+  }
+  .pa-box.deep .pa-label { color: var(--brand); }
+  .pain-speak-list { display: flex; flex-direction: column; gap: 7px; }
+  .pain-speak-item {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 9px;
+    padding: 10px 13px;
+    font-size: 13.8px;
+    color: var(--ink);
+    line-height: 1.62;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 10px;
+  }
 
-  /* 2.3 Selling Points: High-Scan 3-Column Comparison Ledger Table */
-  .ledger-table {
+  /* 2.3 Standalone 5-Pillar Selling Point Framework */
+  .fw-pillar {
     background: var(--surface);
     border: 1px solid var(--border);
     border-radius: var(--radius-lg);
     overflow: hidden;
+    margin-bottom: 16px;
   }
-  .ledger-head {
-    display: grid;
-    grid-template-columns: 0.9fr 1.35fr 1.05fr;
-    gap: 16px;
-    padding: 11px 20px;
+  .fw-pillar-head {
+    padding: 14px 20px;
     background: var(--surface-muted);
     border-bottom: 1px solid var(--border);
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 12px;
+    flex-wrap: wrap;
+  }
+  .fw-pillar-title {
+    display: flex;
+    align-items: baseline;
+    gap: 9px;
+  }
+  .fw-code {
+    font-family: var(--font-mono);
     font-size: 12px;
     font-weight: 600;
-    color: var(--olive);
+    color: var(--brand);
   }
-  .ledger-row {
+  .fw-name {
+    font-family: var(--font-serif);
+    font-size: 16.5px;
+    font-weight: 500;
+    color: var(--ink);
+  }
+  .fw-role { font-size: 12.5px; color: var(--olive); }
+  .fw-row {
     display: grid;
-    grid-template-columns: 0.9fr 1.35fr 1.05fr;
+    grid-template-columns: 0.95fr 1.1fr 1.35fr;
     gap: 16px;
     padding: 16px 20px;
     border-bottom: 1px solid var(--border-subtle);
     align-items: start;
   }
-  .ledger-row:last-child { border-bottom: none; }
-  .ledger-row:hover { background: #fdfafb; }
-  .lg-official { font-weight: 600; font-size: 13.5px; color: var(--brand); line-height: 1.5; }
-  .lg-colloquial { font-size: 14px; color: var(--ink); line-height: 1.65; }
-  .lg-demo { font-size: 13px; color: var(--olive); line-height: 1.6; }
+  .fw-row:last-child { border-bottom: none; }
+  .fw-item-title { font-weight: 600; font-size: 13.8px; color: var(--ink); line-height: 1.5; margin-bottom: 5px; }
+  .fw-src-badge {
+    display: inline-block;
+    font-size: 11px;
+    font-weight: 500;
+    padding: 1px 7px;
+    border-radius: 99px;
+    background: var(--surface-muted);
+    color: var(--olive);
+  }
+  .fw-src-badge.ext {
+    background: var(--brand-tint);
+    color: var(--brand);
+  }
+  .fw-logic { font-size: 13px; color: var(--olive); line-height: 1.62; }
+  .fw-talk-box {
+    background: var(--canvas);
+    border: 1px solid var(--border-subtle);
+    border-radius: 10px;
+    padding: 10px 13px;
+    font-size: 13.6px;
+    color: var(--ink);
+    line-height: 1.65;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 10px;
+  }
   .mobile-field-tag {
     display: none;
     font-size: 11px;
     font-weight: 600;
     color: var(--stone);
-    margin-bottom: 2px;
+    margin-bottom: 3px;
   }
 
   /* 2.4 30s Angles: Teleprompter Speaking Strips */
@@ -1515,12 +1595,14 @@
     .redline-main { font-size: 17.5px; margin: 8px 0 14px; }
     .redline-grid, .pain-grid, .two-col { grid-template-columns: 1fr; gap: 10px; }
 
-    /* Mobile Labeled Ledger & Compliance Rows */
-    .ledger-head, .comp-head { display: none; }
-    .ledger-row, .comp-row { grid-template-columns: 1fr; gap: 10px; padding: 14px 15px; }
+    /* Mobile Labeled Framework, Pain Analysis & Compliance Rows */
+    .comp-head { display: none; }
+    .fw-row, .comp-row, .pain-analysis-grid { grid-template-columns: 1fr; gap: 10px; }
+    .fw-row, .comp-row { padding: 14px 15px; }
+    .fw-pillar-head { padding: 12px 15px; }
     .mobile-field-tag { display: block; }
-    .comp-safe-box { flex-direction: column; align-items: stretch; gap: 8px; }
-    .comp-safe-box .btn { align-self: flex-end; }
+    .comp-safe-box, .fw-talk-box, .pain-speak-item { flex-direction: column; align-items: stretch; gap: 8px; }
+    .comp-safe-box .btn, .fw-talk-box .btn, .pain-speak-item .btn { align-self: flex-end; }
     .alt-item { flex-direction: column; align-items: stretch; gap: 7px; }
     .alt-item .btn { align-self: flex-end; }
 
@@ -1712,10 +1794,10 @@
             <button class="sb-sub-btn" onclick="selectProductTab('redline')"><span class="txt">机制与价格红线</span></button>
           </div>
           <div class="sb-sub-row" data-prod-tab="pain">
-            <button class="sb-sub-btn" onclick="selectProductTab('pain')"><span class="txt">4 组人群痛点</span></button>
+            <button class="sb-sub-btn" onclick="selectProductTab('pain')"><span class="txt">人群痛点深度分析</span></button>
           </div>
           <div class="sb-sub-row" data-prod-tab="sell">
-            <button class="sb-sub-btn" onclick="selectProductTab('sell')"><span class="txt">6 大卖点大白话</span></button>
+            <button class="sb-sub-btn" onclick="selectProductTab('sell')"><span class="txt">产品卖点框架 (5维)</span></button>
           </div>
           <div class="sb-sub-row" data-prod-tab="angle">
             <button class="sb-sub-btn" onclick="selectProductTab('angle')"><span class="txt">30 秒防词穷切口</span></button>
@@ -1858,8 +1940,8 @@
         <!-- Mobile-only switcher when sidebar is hidden -->
         <div class="mobile-prod-bar" id="mobile-prod-bar">
           <button class="pill active" data-prod-tab="redline" onclick="selectProductTab('redline')">机制红线</button>
-          <button class="pill" data-prod-tab="pain" onclick="selectProductTab('pain')">4组痛点</button>
-          <button class="pill" data-prod-tab="sell" onclick="selectProductTab('sell')">6大卖点</button>
+          <button class="pill" data-prod-tab="pain" onclick="selectProductTab('pain')">痛点深度分析</button>
+          <button class="pill" data-prod-tab="sell" onclick="selectProductTab('sell')">5维卖点框架</button>
           <button class="pill" data-prod-tab="angle" onclick="selectProductTab('angle')">30秒切口</button>
           <button class="pill" data-prod-tab="comp" onclick="selectProductTab('comp')">违禁词避雷</button>
         </div>
@@ -2008,6 +2090,7 @@ const COLOR_PRESETS = [
 
 let currentPage = "clips";
 let activeProductTab = "redline";
+let activeFwPillar = "all";
 let activeInspectorTab = "rhythm";
 let activeClipId = "clip1";
 let activeCat = "全部";
@@ -2029,9 +2112,9 @@ const PAGE_META = {
 
 const PROD_TAB_META = {
   redline: { title: "理产品 · 机制与价格红线", sub: "上播绝对不能念错的价格、礼赠、试用保障与发货口径" },
-  pain: { title: "理产品 · 4 组人群痛点", sub: "综合 5 页资料与 2 条同行切片，按人群场景归纳，张口就能说" },
-  sell: { title: "理产品 · 6 大卖点大白话", sub: "三栏对照：官方卖点 → 直播间大白话 → 演示与打比方技巧" },
-  angle: { title: "理产品 · 30 秒防词穷切口", sub: "4 套不同切入角度，附字数与口播时长，一键复制轮着讲" },
+  pain: { title: "人群痛点深度分析", sub: "超越原稿和切片：从消费心理、化妆场景、过往踩坑深挖 5 组高转化痛点" },
+  sell: { title: "产品卖点框架（5 维结构）", sub: "独立可复用卖点框架：核心机理 / 场景体验 / 对比降维 / 信任破疑 / 临门兜底" },
+  angle: { title: "理产品 · 30 秒防词穷切口", sub: "结合新挖痛点重构 4 套切入角度，附字数与口播时长，一键复制" },
   comp: { title: "理产品 · 违禁词避雷", sub: "左右对照：左栏踩线原话与原因 → 右栏可直接念的安全替换句" }
 };
 
@@ -2682,6 +2765,11 @@ function jumpToClip(id) {
   }
 }
 
+function selectFwPillar(id) {
+  activeFwPillar = id;
+  renderProductPage();
+}
+
 function selectProductTab(tabKey) {
   activeProductTab = tabKey;
   if (currentPage !== "product") switchPage("product");
@@ -2860,38 +2948,86 @@ function renderProductPage() {
     </div>
   `;
 
-  // 2. Pain Points (Direct Editorial Blocks, no nested outer card)
-  const pains = p.pain_points.filter(g => matchesSearch(g.group + g.scenes.join(" ")));
-  document.getElementById("sec-pain").innerHTML = `<div class="pain-grid">` + pains.map(g => `
+  // 2. Deep Pain Point Analysis (Surface -> Deep Psychological Analysis -> Ready-to-Speak)
+  const pains = p.pain_points.filter(g => matchesSearch(g.group + g.surface + g.deep_why + g.scenes.join(" ")));
+  document.getElementById("sec-pain").innerHTML = `<div class="pain-grid">` + pains.map((g, idx) => `
     <div class="pain-block">
       <div class="pain-head">
-        <div class="pain-title">${g.group}</div>
-        <span class="q-cat cat-push">${g.tag}</span>
+        <div class="pain-title"><span class="fw-code" style="margin-right:7px;">0${idx+1}</span>${escapeHtml(g.group)}</div>
+        <span class="q-cat ${g.is_new ? 'cat-push' : ''}">${g.is_new ? '分析新挖 · 原稿未提' : escapeHtml(g.tag)}</span>
       </div>
-      <ul class="pain-list">
-        ${g.scenes.map(s => `<li>${s}</li>`).join("")}
-      </ul>
+      <div class="pain-analysis-grid">
+        <div class="pa-box">
+          <div class="pa-label">表层困扰（用户嘴上说的）</div>
+          <div>${escapeHtml(g.surface)}</div>
+        </div>
+        <div class="pa-box deep">
+          <div class="pa-label">深度分析 · 真正下单诱因</div>
+          <div>${escapeHtml(g.deep_why)}</div>
+        </div>
+      </div>
+      <div class="pain-speak-list">
+        ${g.scenes.map(s => {
+          const ss = escapeHtml(s).replace(/'/g, "\'");
+          return `<div class="pain-speak-item"><span>“${escapeHtml(s)}”</span><button class="btn btn-xs" style="flex-shrink:0;" onclick="copyText('${ss}')">复制</button></div>`;
+        }).join("")}
+      </div>
     </div>
   `).join("") + `</div>`;
 
-  // 3. Selling Points (3-Column Comparison Ledger Table)
-  const sps = p.selling_points.filter(sp => matchesSearch(sp.official + sp.colloquial + sp.demo));
-  document.getElementById("sec-sell").innerHTML = `
-    <div class="ledger-table">
-      <div class="ledger-head">
-        <div>官方卖点 / 依据</div>
-        <div>直播间大白话翻译</div>
-        <div>怎么演示与打比方</div>
-      </div>
-      ${sps.map(sp => `
-        <div class="ledger-row">
-          <div><span class="mobile-field-tag">官方卖点 / 依据</span><div class="lg-official">${sp.official}</div></div>
-          <div><span class="mobile-field-tag">直播间大白话</span><div class="lg-colloquial">${sp.colloquial}</div></div>
-          <div><span class="mobile-field-tag">演示与打比方</span><div class="lg-demo">${sp.demo}</div></div>
-        </div>
+  // 3. Standalone 5-Pillar Selling Point Framework
+  const fwList = p.selling_framework || [];
+  const fwFiltersHtml = `
+    <div class="filters">
+      <button class="pill ${activeFwPillar === 'all' ? 'active' : ''}" onclick="selectFwPillar('all')">全部 5 维框架</button>
+      ${fwList.map(f => `
+        <button class="pill ${activeFwPillar === f.id ? 'active' : ''}" onclick="selectFwPillar('${f.id}')">${f.code} ${f.pillar}</button>
       `).join("")}
     </div>
   `;
+  const visiblePillars = fwList
+    .filter(f => activeFwPillar === "all" || f.id === activeFwPillar)
+    .map(f => ({
+      ...f,
+      items: f.items.filter(it => matchesSearch(f.pillar + f.role + it.title + it.logic + it.talk + it.source))
+    }))
+    .filter(f => f.items.length > 0);
+
+  document.getElementById("sec-sell").innerHTML = fwFiltersHtml + (visiblePillars.length ? visiblePillars.map(f => `
+    <div class="fw-pillar">
+      <div class="fw-pillar-head">
+        <div class="fw-pillar-title">
+          <span class="fw-code">${f.code}</span>
+          <span class="fw-name">${f.pillar}</span>
+        </div>
+        <span class="fw-role">${f.role}</span>
+      </div>
+      ${f.items.map(it => {
+        const st = escapeHtml(it.talk).replace(/'/g, "\'");
+        const isExt = it.source === "分析延伸";
+        return `
+          <div class="fw-row">
+            <div>
+              <span class="mobile-field-tag">卖点主张</span>
+              <div class="fw-item-title">${escapeHtml(it.title)}</div>
+              <span class="fw-src-badge ${isExt ? 'ext' : ''}">${isExt ? 'AI 深度分析延伸' : '资料结构化提炼'}</span>
+            </div>
+            <div>
+              <span class="mobile-field-tag">底层分析逻辑</span>
+              <div class="fw-logic">${escapeHtml(it.logic)}</div>
+            </div>
+            <div>
+              <span class="mobile-field-tag">直播间直接讲法</span>
+              <div class="fw-talk-box">
+                <span>${escapeHtml(it.talk)}</span>
+                <button class="btn btn-xs" style="background:#fff;flex-shrink:0;" onclick="copyText('${st}')">复制</button>
+              </div>
+            </div>
+          </div>
+        `;
+      }).join("")}
+    </div>
+  `).join("") : `<div style="text-align:center;color:var(--stone);padding:36px;background:var(--surface);border:1px solid var(--border);border-radius:var(--radius-lg);">没有匹配到相关卖点，清空搜索框试试</div>`);
 
   // 4. 30s Angles (Full-width Speaking Strips with Duration & Copy)
   const angles = p.angles_30s.filter(a => matchesSearch(a.title + a.script));
