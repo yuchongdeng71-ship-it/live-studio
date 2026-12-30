@@ -1262,6 +1262,170 @@
 
   /* Shared Grid */
   .two-col { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+  .three-col { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
+
+  /* Self-Review Module Styles */
+  .sr-summary-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-lg);
+    padding: 18px 20px;
+    margin-bottom: 16px;
+  }
+  .sr-summary-text {
+    font-size: 14.5px;
+    color: var(--ink);
+    line-height: 1.7;
+    margin-top: 8px;
+  }
+  .sr-metric-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-md);
+    padding: 14px 16px;
+  }
+  .sr-metric-lbl { font-size: 12px; color: var(--stone); margin-bottom: 4px; }
+  .sr-metric-val {
+    font-family: var(--font-serif);
+    font-size: 22px;
+    font-weight: 500;
+    color: var(--brand);
+    line-height: 1.25;
+  }
+  .sr-metric-note { font-size: 12.2px; color: var(--olive); margin-top: 5px; line-height: 1.5; }
+
+  .sr-section {
+    margin-top: 20px;
+  }
+  .sr-sec-head {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 10px;
+    margin-bottom: 11px;
+    flex-wrap: wrap;
+  }
+  .sr-sec-title {
+    font-family: var(--font-serif);
+    font-size: 17px;
+    font-weight: 500;
+    color: var(--ink);
+  }
+  .sr-sec-sub { font-size: 12.2px; color: var(--stone); }
+
+  .pacing-box {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-lg);
+    padding: 16px 20px;
+  }
+  .pacing-row {
+    padding: 11px 0;
+    border-bottom: 1px solid var(--border-subtle);
+  }
+  .pacing-row:last-child { border-bottom: none; }
+  .pacing-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 7px;
+    flex-wrap: wrap;
+  }
+  .pacing-stage { font-size: 13.8px; font-weight: 600; color: var(--ink); }
+  .pacing-nums { font-family: var(--font-mono); font-size: 12px; color: var(--olive); }
+  .pacing-bars { display: flex; flex-direction: column; gap: 5px; margin-bottom: 6px; }
+  .pbar-line { display: flex; align-items: center; gap: 8px; font-size: 11.5px; color: var(--stone); }
+  .pbar-track {
+    flex: 1;
+    height: 7px;
+    background: var(--surface-muted);
+    border-radius: 99px;
+    overflow: hidden;
+  }
+  .pbar-fill { height: 100%; border-radius: 99px; background: var(--brand); }
+  .pbar-fill.bench { background: var(--ring); }
+  .pacing-tip { font-size: 12.6px; color: var(--olive); line-height: 1.55; }
+
+  .filler-chips {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+    margin-top: 12px;
+  }
+  .filler-chip {
+    background: var(--canvas);
+    border: 1px solid var(--border-subtle);
+    border-radius: 10px;
+    padding: 10px 12px;
+  }
+  .filler-top { display: flex; justify-content: space-between; align-items: center; margin-bottom: 4px; }
+  .filler-word { font-weight: 600; font-size: 13.5px; color: var(--ink); }
+  .filler-cnt { font-family: var(--font-mono); font-size: 12px; color: var(--brand); font-weight: 600; }
+  .filler-tip { font-size: 12px; color: var(--olive); line-height: 1.5; }
+
+  .upgrade-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-lg);
+    padding: 16px 20px;
+    margin-bottom: 12px;
+  }
+  .upgrade-title {
+    font-family: var(--font-serif);
+    font-size: 15.5px;
+    font-weight: 500;
+    color: var(--ink);
+    margin-bottom: 12px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+  }
+  .upgrade-grid {
+    display: grid;
+    grid-template-columns: 1fr 1.2fr;
+    gap: 12px;
+    margin-bottom: 10px;
+  }
+  .upg-orig {
+    background: var(--canvas);
+    border: 1px solid var(--border-subtle);
+    border-radius: 10px;
+    padding: 11px 13px;
+    font-size: 13.2px;
+    color: var(--olive);
+    line-height: 1.62;
+  }
+  .upg-better {
+    background: var(--sage-bg);
+    border: 1px solid var(--sage-border);
+    border-radius: 10px;
+    padding: 11px 13px;
+    font-size: 13.8px;
+    color: var(--ink);
+    line-height: 1.65;
+  }
+  .upg-reason { font-size: 12.6px; color: var(--olive); line-height: 1.55; }
+
+  .sr-comp-good {
+    background: var(--sage-bg);
+    border: 1px solid var(--sage-border);
+    color: var(--sage);
+    border-radius: var(--radius-md);
+    padding: 12px 15px;
+    font-size: 13.5px;
+    font-weight: 500;
+    margin-bottom: 10px;
+  }
+  .sr-comp-warn {
+    background: var(--surface);
+    border: 1px solid var(--danger-border);
+    border-radius: var(--radius-md);
+    padding: 13px 15px;
+    margin-bottom: 10px;
+  }
 
   /* Toolbox QA */
   .subtabs {
@@ -1593,7 +1757,7 @@
 
     .redline-box { padding: 16px; }
     .redline-main { font-size: 17.5px; margin: 8px 0 14px; }
-    .redline-grid, .pain-grid, .two-col { grid-template-columns: 1fr; gap: 10px; }
+    .redline-grid, .pain-grid, .two-col, .three-col, .filler-chips, .upgrade-grid { grid-template-columns: 1fr; gap: 10px; }
 
     /* Mobile Labeled Framework, Pain Analysis & Compliance Rows */
     .comp-head { display: none; }
@@ -1808,7 +1972,19 @@
         </div>
       </div>
 
-      <!-- Group 3 & 4 -->
+      <!-- Group 3: 自我切片复盘 + Indented Self Clips -->
+      <div class="nav-section">
+        <button class="sb-item" data-page="selfreview" onclick="switchPage('selfreview')">
+          <span class="sb-item-left">
+            <svg class="icon" viewBox="0 0 24 24"><path d="M12 1a3 3 0 0 0-3 3v8a3 3 0 0 0 6 0V4a3 3 0 0 0-3-3z"/><path d="M19 10v2a7 7 0 0 1-14 0v-2"/><line x1="12" y1="19" x2="12" y2="23"/><line x1="8" y1="23" x2="16" y2="23"/></svg>
+            <span class="txt">自我切片复盘</span>
+          </span>
+          <span class="sb-badge">1</span>
+        </button>
+        <div class="sb-subtree" id="sb-self-list"></div>
+      </div>
+
+      <!-- Group 4 & 5 -->
       <div class="nav-section">
         <button class="sb-item" data-page="starred" onclick="switchPage('starred')">
           <span class="sb-item-left">
@@ -1953,7 +2129,13 @@
         <div id="sec-comp" class="prod-panel" style="display:none;"></div>
       </div>
 
-      <!-- PAGE 3: 已收藏话术 -->
+      <!-- PAGE 3: 自我切片复盘 -->
+      <div id="page-selfreview" class="page">
+        <div class="clip-context-bar" id="self-context-bar"></div>
+        <div id="self-review-content"></div>
+      </div>
+
+      <!-- PAGE 4: 已收藏话术 -->
       <div id="page-starred" class="page">
         <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px;margin-bottom:16px;">
           <div class="filters" id="starred-cat-filters" style="margin-bottom:0;"></div>
@@ -2068,7 +2250,7 @@
 <div id="audio-pool" style="display:none;"></div>
 
 <script>
-let DATA = { product: {}, clips: [], ui_meta: {} };
+let DATA = { product: {}, clips: [], self_reviews: [], ui_meta: {} };
 let SESSION_PASSCODE = "";
 const audioLoadPromises = {};
 const STORAGE_PASS = "wis_v1_pass_v1";
@@ -2093,6 +2275,7 @@ let activeProductTab = "redline";
 let activeFwPillar = "all";
 let activeInspectorTab = "rhythm";
 let activeClipId = "clip1";
+let activeSelfId = "self1";
 let activeCat = "全部";
 let activeStarCat = "全部";
 let searchQuery = "";
@@ -2105,7 +2288,8 @@ const audioMap = {};
 
 const PAGE_META = {
   clips: { title: "扒直播间", sub: "在左侧目录切换切片并可改名，右侧按需切节奏骨架与完整逐字稿" },
-  product: { title: "理产品 · 痛点卖点总表", sub: "综合话术资料与同行切片自动归纳" },
+  product: { title: "理产品 · 痛点卖点总表", sub: "深度分析痛点 + 5 维卖点框架" },
+  selfreview: { title: "自我切片复盘", sub: "温和纠偏 · 先夸高光再给下场直接可念的替换句，对比同行找节奏差" },
   starred: { title: "已收藏话术", sub: "汇总星标收藏与手动记录的全部顺口金句，上播前单手速刷" },
   toolbox: { title: "公屏急救与速看", sub: "高频刁钻提问一句话嘴替 + 机制红线与 30 秒防词穷切口" }
 };
@@ -2348,6 +2532,11 @@ document.addEventListener("click", () => {
 function getAllStarredItems() {
   const items = [];
   customQuotes.forEach(cq => items.push({ type: "custom", clip: null, q: cq }));
+  (DATA.self_reviews || []).forEach(sr => {
+    (sr.highlights || []).forEach(h => {
+      if (starred.has(h.id)) items.push({ type: "self", clip: sr, q: h });
+    });
+  });
   DATA.clips.forEach(c => {
     c.quotes.forEach(q => {
       if (starred.has(q.id)) items.push({ type: "clip", clip: c, q });
@@ -2419,6 +2608,10 @@ function catClass(cat) {
   return "";
 }
 
+function getAllAudioSources() {
+  return [...(DATA.clips || []), ...(DATA.self_reviews || [])];
+}
+
 /* AES-256-GCM Browser Decryptor */
 async function decryptEncBuffer(arrayBuf, password) {
   const bytes = new Uint8Array(arrayBuf);
@@ -2440,7 +2633,7 @@ async function decryptEncBuffer(arrayBuf, password) {
 async function ensureDecryptedAudio(clipId) {
   if (audioMap[clipId] && audioMap[clipId].dataset.ready === "1") return audioMap[clipId];
   if (audioLoadPromises[clipId]) return audioLoadPromises[clipId];
-  const clip = DATA.clips.find(c => c.id === clipId);
+  const clip = getAllAudioSources().find(c => c.id === clipId);
   if (!clip) return null;
   audioLoadPromises[clipId] = (async () => {
     const resp = await fetch(clip.audio);
@@ -2460,7 +2653,7 @@ async function ensureDecryptedAudio(clipId) {
 function initAudioPool() {
   const pool = document.getElementById("audio-pool");
   pool.innerHTML = "";
-  DATA.clips.forEach(c => {
+  getAllAudioSources().forEach(c => {
     const a = document.createElement("audio");
     a.preload = "auto";
     a.dataset.ready = "0";
@@ -2477,7 +2670,6 @@ function initAudioPool() {
     });
     pool.appendChild(a);
     audioMap[c.id] = a;
-    // Background pre-decrypt so first tap plays synchronously on iPhone
     ensureDecryptedAudio(c.id).catch(() => {});
   });
 }
@@ -2501,7 +2693,7 @@ function playSnippet(clipId, quoteId, startSec, endSec, label) {
   if (activeAudioEl) {
     try { activeAudioEl.pause(); } catch(e) {}
   }
-  const clip = DATA.clips.find(c => c.id === clipId);
+  const clip = getAllAudioSources().find(c => c.id === clipId);
   let a = audioMap[clipId];
   if (!clip || !a) return;
   if (a.dataset.ready !== "1") {
@@ -2560,6 +2752,7 @@ function toggleStar(qid) {
   }
   saveAllState();
   renderClipsPage();
+  renderSelfReviewPage();
   renderStarredPage();
   renderRightDrawer();
 }
@@ -2599,10 +2792,10 @@ function saveCustomQuote() {
   showToast("已存进「已收藏话术」");
 }
 
-/* Rename Clip */
+/* Rename Clip (works for both Competitor Clips & Self Clips) */
 function openRenameModal(clipId, ev) {
   if (ev) ev.stopPropagation();
-  const clip = DATA.clips.find(c => c.id === clipId);
+  const clip = getAllAudioSources().find(c => c.id === clipId);
   if (!clip) return;
   renamingClipId = clipId;
   const inp = document.getElementById("rename-input");
@@ -2622,6 +2815,7 @@ function saveClipRename() {
   saveAllState();
   closeRenameModal();
   renderClipsPage();
+  renderSelfReviewPage();
   renderStarredPage();
   renderRightDrawer();
   showToast("已改名为：" + val);
@@ -2632,6 +2826,7 @@ function resetClipRename() {
   saveAllState();
   closeRenameModal();
   renderClipsPage();
+  renderSelfReviewPage();
   renderStarredPage();
   renderRightDrawer();
   showToast("已恢复默认切片名");
@@ -2678,6 +2873,7 @@ function onSearch(val) {
   searchQuery = (val || "").trim().toLowerCase();
   renderClipsPage();
   renderProductPage();
+  renderSelfReviewPage();
   renderStarredPage();
   renderRightDrawer();
 }
@@ -3120,6 +3316,211 @@ function renderToolboxStatic() {
   `;
 }
 
+function renderSidebarSelf() {
+  const el = document.getElementById("sb-self-list");
+  if (!el) return;
+  el.innerHTML = (DATA.self_reviews || []).map(sr => {
+    const name = getClipName(sr);
+    const active = currentPage === "selfreview" && activeSelfId === sr.id;
+    return `
+      <div class="sb-sub-row ${active ? 'active' : ''}">
+        <button class="sb-sub-btn" onclick="jumpToSelf('${sr.id}')" title="${escapeHtml(name)}">
+          <span class="txt">${escapeHtml(name)}</span>
+          <span class="sb-sub-dur">${sr.duration}</span>
+        </button>
+        <button class="sb-edit-btn" title="自定义改名" onclick="openRenameModal('${sr.id}', event)">${ICO_EDIT}</button>
+      </div>
+    `;
+  }).join("");
+}
+
+function jumpToSelf(id) {
+  activeSelfId = id;
+  stopAudio();
+  if (currentPage !== "selfreview") switchPage("selfreview");
+  else {
+    renderSelfReviewPage();
+    closeSidebar();
+    window.scrollTo({ top: 0, behavior: "smooth" });
+  }
+}
+
+function renderSelfReviewPage() {
+  renderSidebarSelf();
+  const list = DATA.self_reviews || [];
+  const sr = list.find(x => x.id === activeSelfId) || list[0];
+  const bar = document.getElementById("self-context-bar");
+  const body = document.getElementById("self-review-content");
+  if (!sr || !bar || !body) return;
+
+  const name = getClipName(sr);
+  bar.innerHTML = `
+    <div class="ccb-left">
+      <span class="ccb-name">${escapeHtml(name)}</span>
+      <span class="mono-pill">${sr.duration}</span>
+      <span class="ccb-style">复盘日期 ${sr.date} · 点任意时间戳可听自己原声</span>
+    </div>
+    <div style="display:flex;gap:7px;align-items:center;">
+      <button class="btn btn-xs" onclick="openRenameModal('${sr.id}', event)">${ICO_EDIT}<span>改名</span></button>
+    </div>
+  `;
+
+  const highlightsHtml = sr.highlights.map(h => {
+    const isStar = starred.has(h.id);
+    const isPlaying = playingQuoteId === h.id;
+    const safeT = escapeHtml(h.text).replace(/'/g, "\'");
+    return `
+      <div class="quote-card ${isPlaying ? 'playing' : ''}">
+        <div class="q-head">
+          <span class="q-cat cat-trust">${escapeHtml(h.cat)}</span>
+          <span class="q-source">我的原声 · ${h.time_str}</span>
+        </div>
+        <div class="q-text">“${escapeHtml(h.text)}”</div>
+        <div class="q-why"><strong>亮点点评：</strong>${escapeHtml(h.why)}</div>
+        <div class="q-actions">
+          <button class="btn btn-play ${isPlaying ? 'is-playing' : ''}" data-qid="${h.id}" data-tstr="${h.time_str}"
+            onclick="playSnippet('${sr.id}','${h.id}',${h.start},${h.end},'我的高光 · ${h.time_str}')">
+            ${isPlaying ? ICO_STOP + '<span>停止原声</span>' : ICO_PLAY + '<span>听自己原声 ' + h.time_str + '</span>'}
+          </button>
+          <button class="btn btn-star ${isStar ? 'starred' : ''}" onclick="toggleStar('${h.id}')">
+            ${isStar ? ICO_STAR_FILL + '<span>已收进金句库</span>' : ICO_STAR + '<span>收入收藏</span>'}
+          </button>
+          <button class="btn" onclick="copyText('${safeT}')">${ICO_COPY}<span>复制</span></button>
+        </div>
+      </div>
+    `;
+  }).join("");
+
+  const pacingHtml = `
+    <div class="pacing-box">
+      ${sr.pacing_compare.map(pc => `
+        <div class="pacing-row">
+          <div class="pacing-top">
+            <span class="pacing-stage">${escapeHtml(pc.stage)}</span>
+            <span class="pacing-nums">我 ${pc.me}% · 标杆同行 ${pc.bench}%</span>
+          </div>
+          <div class="pacing-bars">
+            <div class="pbar-line"><span style="width:44px;">我的切片</span><div class="pbar-track"><div class="pbar-fill" style="width:${pc.me}%;"></div></div></div>
+            <div class="pbar-line"><span style="width:44px;">标杆同行</span><div class="pbar-track"><div class="pbar-fill bench" style="width:${pc.bench}%;"></div></div></div>
+          </div>
+          <div class="pacing-tip">${escapeHtml(pc.tip)}</div>
+        </div>
+      `).join("")}
+      <div class="filler-chips">
+        ${sr.fillers.map(f => `
+          <div class="filler-chip">
+            <div class="filler-top"><span class="filler-word">高频词「${escapeHtml(f.word)}」</span><span class="filler-cnt">×${f.count}</span></div>
+            <div class="filler-tip">${escapeHtml(f.tip)}</div>
+          </div>
+        `).join("")}
+      </div>
+    </div>
+  `;
+
+  const upgradesHtml = sr.upgrades.map((u, idx) => {
+    const uid = `${sr.id}_upg_${idx}`;
+    const isPlaying = playingQuoteId === uid;
+    const safeB = escapeHtml(u.better).replace(/'/g, "\'");
+    return `
+      <div class="upgrade-card">
+        <div class="upgrade-title">
+          <span>${escapeHtml(u.title)}</span>
+          <button class="btn btn-xs btn-play ${isPlaying ? 'is-playing' : ''}" data-qid="${uid}" data-tstr="${u.time_str}"
+            onclick="playSnippet('${sr.id}','${uid}',${u.start},${u.end},'待优化原声 · ${u.time_str}')">
+            ${isPlaying ? ICO_STOP + '<span>停止</span>' : ICO_PLAY + '<span>听刚才原声 ' + u.time_str + '</span>'}
+          </button>
+        </div>
+        <div class="upgrade-grid">
+          <div class="upg-orig">
+            <div class="pa-label">你刚才说的（${u.time_str}）</div>
+            <div>“${escapeHtml(u.original)}”</div>
+          </div>
+          <div class="upg-better">
+            <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:4px;">
+              <span class="pa-label" style="color:var(--sage);margin:0;">下场直接照念的升级句</span>
+              <button class="btn btn-xs" style="background:#fff;" onclick="copyText('${safeB}')">复制</button>
+            </div>
+            <div>“${escapeHtml(u.better)}”</div>
+          </div>
+        </div>
+        <div class="upg-reason"><strong>为什么这样改转化更高：</strong>${escapeHtml(u.reason)}</div>
+      </div>
+    `;
+  }).join("");
+
+  const compHtml = sr.compliance_checks.map(c => {
+    if (c.status === "good") return `<div class="sr-comp-good">✓ ${escapeHtml(c.point)}</div>`;
+    return `
+      <div class="sr-comp-warn">
+        <div style="display:flex;align-items:center;gap:8px;margin-bottom:5px;flex-wrap:wrap;">
+          <span class="mono-pill">${c.time_str}</span>
+          <span style="font-weight:600;color:var(--danger);font-size:13.8px;">${escapeHtml(c.point)}</span>
+        </div>
+        <div style="font-size:13px;color:var(--sage);line-height:1.6;"><strong>安全改法：</strong>${escapeHtml(c.fix)}</div>
+      </div>
+    `;
+  }).join("");
+
+  body.innerHTML = `
+    <div class="sr-summary-card">
+      <div style="display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;">
+        <span class="q-cat cat-trust">本段总评 · 温和复盘</span>
+        <span class="mono-pill">共 1025 字 · 313 字/分</span>
+      </div>
+      <div class="sr-summary-text">${escapeHtml(sr.summary)}</div>
+    </div>
+
+    <div class="three-col">
+      ${sr.metrics.map(m => `
+        <div class="sr-metric-card">
+          <div class="sr-metric-lbl">${escapeHtml(m.label)}</div>
+          <div class="sr-metric-val">${escapeHtml(m.value)}</div>
+          <div class="sr-metric-note">${escapeHtml(m.note)}</div>
+        </div>
+      `).join("")}
+    </div>
+
+    <div class="sr-section">
+      <div class="sr-sec-head">
+        <div class="sr-sec-title">1. 本段做得特别好的 3 个闪光点</div>
+        <div class="sr-sec-sub">满意的可以直接点「收入收藏」沉淀成你的专属金句</div>
+      </div>
+      ${highlightsHtml}
+    </div>
+
+    <div class="sr-section">
+      <div class="sr-sec-head">
+        <div class="sr-sec-title">2. 节奏占比对比（我 vs 标杆同行）&amp; 高频词提醒</div>
+        <div class="sr-sec-sub">直观看到时间花在哪里、哪一环还可以匀 30 秒出来</div>
+      </div>
+      ${pacingHtml}
+    </div>
+
+    <div class="sr-section">
+      <div class="sr-sec-head">
+        <div class="sr-sec-title">3. 下场最值钱的 3 处升级替换</div>
+        <div class="sr-sec-sub">不堆大道理，只改最拉转化的 3 个节点</div>
+      </div>
+      ${upgradesHtml}
+    </div>
+
+    <div class="sr-section">
+      <div class="sr-sec-head">
+        <div class="sr-sec-title">4. 本段违禁词提前排雷</div>
+        <div class="sr-sec-sub">帮新人提前避开平台扣分点</div>
+      </div>
+      ${compHtml}
+    </div>
+
+    <div class="sr-section">
+      <details style="background:var(--surface);border:1px solid var(--border);border-radius:var(--radius-lg);padding:14px 18px;">
+        <summary style="cursor:pointer;font-weight:600;font-size:13.5px;color:var(--charcoal);">展开本段 03:16 完整逐字稿（已纠错）</summary>
+        <div class="transcript-full" style="margin-top:12px;padding-top:12px;border-top:1px solid var(--border-subtle);">${escapeHtml(sr.transcript)}</div>
+      </details>
+    </div>
+  `;
+}
+
 function switchPage(page) {
   currentPage = page;
   document.querySelectorAll(".page").forEach(el => el.classList.remove("active"));
@@ -3130,7 +3531,9 @@ function switchPage(page) {
   document.getElementById("header-title").textContent = PAGE_META[page].title;
   document.getElementById("header-sub").textContent = PAGE_META[page].sub;
   renderSidebarClips();
+  renderSidebarSelf();
   if (page === "clips") renderClipsPage();
+  if (page === "selfreview") renderSelfReviewPage();
   applyProductTabUI();
   if (page === "starred") renderStarredPage();
   closeSidebar();
@@ -3179,6 +3582,7 @@ function bootAppWithData(decryptedData) {
   renderClipsPage();
   renderProductPage();
   applyProductTabUI();
+  renderSelfReviewPage();
   renderStarredPage();
   renderToolboxStatic();
   renderRightDrawer();
